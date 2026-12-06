@@ -1,13 +1,13 @@
 <div class="nifty-page">
   <div class="nifty-logo">
-    <img src="https://i.ibb.co/mVDFnq74/GUJRATI-DP.jpg" alt="King Of Nifty Academy">
+    <img src="YOUR_LOGO_IMAGE_URL" alt="King Of Nifty Academy">
   </div>
 
   <div class="nifty-badge">
     📈 TRADING LEARNING COMMUNITY
   </div>
 
-  <h1>GUJRATI TRADER</h1>
+  <h1>King Of Nifty</h1>
 
   <p class="nifty-description">
     Learn market concepts, chart reading and risk-management
@@ -15,7 +15,7 @@
   </p>
 
   <a class="nifty-button"
-     href="https://t.me/+lBPtS6-EB1A4MjM9"
+     href="YOUR_TELEGRAM_CHANNEL_LINK"
      target="_blank" rel="noopener">
     JOIN FREE TELEGRAM CHANNEL
   </a>
@@ -54,7 +54,7 @@
   </div>
 
   <a class="nifty-button nifty-bottom-button"
-     href="https://t.me/+lBPtS6-EB1A4MjM9"
+     href="YOUR_TELEGRAM_CHANNEL_LINK"
      target="_blank" rel="noopener">
     JOIN FREE TELEGRAM CHANNEL
   </a>
@@ -70,200 +70,243 @@
 </div>
 
 <style>
-  .nifty-page {
-    box-sizing: border-box;
-    width: 100%;
-    max-width: 760px;
-    margin: 0 auto;
-    padding: 25px 25px 30px;
-    background: linear-gradient(180deg, #06131b 0%, #020609 100%);
-    color: #f6f8fb;
-    font-family: Arial, Helvetica, sans-serif;
-    text-align: center;
-    overflow: hidden;
-  }
+.nifty-page,
+.nifty-page * {
+  box-sizing: border-box;
+}
 
-  .nifty-page * {
-    box-sizing: border-box;
+.nifty-page {
+  width: 100%;
+  max-width: 900px;
+  min-height: 100vh;
+  margin: 0 auto !important;
+  padding: 45px 30px 55px;
+  background: linear-gradient(180deg,#06131b,#020609);
+  color: #f6f8fb;
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+  overflow: hidden;
+  position: relative;
+}
+
+/* CENTER LOGO */
+.nifty-logo {
+  width: 300px;
+  height: 300px;
+  max-width: 75%;
+  margin: 0 auto 40px;
+  padding: 8px;
+  border: 6px solid #65d9ff;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 0 35px #008ed877;
+  overflow: hidden;
+}
+
+.nifty-logo img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: contain;
+}
+
+/* BADGE */
+.nifty-badge {
+  display: inline-block;
+  padding: 14px 25px;
+  border: 2px solid #0879a1;
+  border-radius: 40px;
+  color: #53c8ff;
+  font-size: 25px;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+/* HEADING */
+.nifty-page h1 {
+  margin: 0 0 25px;
+  color: #fff;
+  font-size: 58px;
+  line-height: 1.2;
+  font-weight: 800;
+}
+
+/* DESCRIPTION */
+.nifty-description {
+  max-width: 750px;
+  margin: 0 auto 40px;
+  color: #b6c1cb;
+  font-size: 29px;
+  line-height: 1.6;
+}
+
+/* TELEGRAM BUTTON */
+.nifty-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 115px;
+  padding: 25px 18px;
+  border: 2px solid #8ce7ff;
+  border-radius: 24px;
+  background: linear-gradient(110deg,#079fe8,#05609d);
+  box-shadow: 0 0 30px #0089c555;
+  color: #fff !important;
+  font-size: 31px;
+  line-height: 1.4;
+  font-weight: 800;
+  text-decoration: none !important;
+}
+
+/* NOTE */
+.nifty-note {
+  margin: 22px 0 38px;
+  color: #829aa9;
+  font-size: 23px;
+}
+
+/* CONTENT CARD */
+.nifty-card {
+  width: 100%;
+  padding: 35px 35px 20px;
+  border: 2px solid #29343b;
+  border-radius: 30px;
+  background: #0a1116;
+  text-align: left;
+}
+
+.nifty-card h2 {
+  margin: 5px 0 30px;
+  color: #f7f8fa;
+  text-align: center;
+  font-size: 35px;
+  font-weight: 800;
+}
+
+/* FEATURES */
+.nifty-item {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  padding: 25px 0;
+  border-bottom: 1px solid #20292e;
+}
+
+.nifty-item:last-child {
+  border-bottom: none;
+}
+
+.nifty-item span {
+  flex-shrink: 0;
+  font-size: 42px;
+}
+
+.nifty-item p {
+  margin: 0;
+  color: #e3e8ec;
+  font-size: 27px;
+  line-height: 1.5;
+}
+
+/* SECOND BUTTON */
+.nifty-bottom-button {
+  margin-top: 38px;
+}
+
+.nifty-footer {
+  color: #829aa9;
+  font-size: 22px;
+  margin-top: 22px;
+}
+
+.nifty-disclaimer {
+  margin-top: 35px;
+  color: #82919a;
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+/* MOBILE CENTER DESIGN */
+@media (max-width: 600px) {
+
+  .nifty-page {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-height: 100vh;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    padding: 35px 20px 45px;
   }
 
   .nifty-logo {
-    width: 250px;
-    height: 250px;
-    max-width: 75%;
-    margin: -55px auto 35px;
-    padding: 8px;
-    border: 5px solid #65d9ff;
-    border-radius: 50%;
-    background: #fff;
-    box-shadow: 0 0 25px #008ed855;
-    overflow: hidden;
-  }
-
-  .nifty-logo img {
-    width: 100%;
-    height: 100%;
-    border-radius: 50%;
-    object-fit: contain;
+    width: 260px;
+    height: 260px;
+    max-width: 80%;
+    margin: 0 auto 35px;
   }
 
   .nifty-badge {
-    display: inline-block;
-    padding: 11px 20px;
-    border: 1px solid #0879a1;
-    border-radius: 35px;
-    color: #53c8ff;
-    font-size: 21px;
-    font-weight: 700;
-    margin-bottom: 17px;
+    font-size: 19px;
+    padding: 12px 16px;
   }
 
   .nifty-page h1 {
-    margin: 0 0 17px;
-    color: #fff;
-    font-size: 46px;
-    line-height: 1.2;
-    font-weight: 700;
+    font-size: 43px;
+    margin-bottom: 22px;
   }
 
   .nifty-description {
-    margin: 0 auto 34px;
-    color: #b6c1cb;
     font-size: 23px;
     line-height: 1.6;
+    margin-bottom: 32px;
   }
 
   .nifty-button {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 100%;
-    min-height: 94px;
+    min-height: 100px;
     padding: 20px 12px;
-    border: 1px solid #8ce7ff;
+    font-size: 25px;
     border-radius: 20px;
-    background: linear-gradient(110deg, #079fe8, #05609d);
-    box-shadow: 0 0 20px #0089c533;
-    color: #fff !important;
-    font-size: 27px;
-    line-height: 1.3;
-    font-weight: 700;
-    text-decoration: none !important;
-    transition: opacity .2s;
-  }
-
-  .nifty-button:hover {
-    opacity: .9;
   }
 
   .nifty-note {
-    margin: 14px 0 25px;
-    color: #829aa9;
     font-size: 18px;
+    margin: 20px 0 30px;
   }
 
   .nifty-card {
-    padding: 26px 26px 12px;
-    border: 1px solid #29343b;
-    border-radius: 28px;
-    background: #0a1116;
-    text-align: left;
+    padding: 28px 22px 15px;
+    border-radius: 25px;
   }
 
   .nifty-card h2 {
-    margin: 3px 0 22px;
-    color: #f7f8fa;
-    text-align: center;
-    font-size: 27px;
+    font-size: 29px;
+    margin-bottom: 25px;
   }
 
   .nifty-item {
-    display: flex;
-    align-items: center;
-    gap: 20px;
-    padding: 19px 0;
-    border-bottom: 1px solid #20292e;
-  }
-
-  .nifty-item:last-child {
-    border-bottom: none;
+    gap: 18px;
+    padding: 23px 0;
   }
 
   .nifty-item span {
-    flex-shrink: 0;
-    font-size: 30px;
+    font-size: 34px;
   }
 
   .nifty-item p {
-    margin: 0;
-    color: #e3e8ec;
-    font-size: 21px;
-    line-height: 1.5;
+    font-size: 22px;
   }
 
   .nifty-bottom-button {
-    margin-top: 26px;
+    margin-top: 30px;
   }
 
   .nifty-footer {
-    color: #829aa9;
-    font-size: 16px;
+    font-size: 18px;
   }
 
   .nifty-disclaimer {
-    margin-top: 25px;
-    color: #82919a;
-    font-size: 12px;
-    line-height: 1.6;
+    font-size: 14px;
   }
-
-  @media (max-width: 480px) {
-    .nifty-page {
-      padding: 20px 25px 28px;
-    }
-
-    .nifty-logo {
-      width: 250px;
-      height: 250px;
-      margin-top: -45px;
-      margin-bottom: 35px;
-    }
-
-    .nifty-badge {
-      padding: 10px 15px;
-      font-size: 17px;
-    }
-
-    .nifty-page h1 {
-      font-size: 38px;
-    }
-
-    .nifty-description {
-      font-size: 21px;
-      line-height: 1.7;
-    }
-
-    .nifty-button {
-      min-height: 94px;
-      font-size: 23px;
-      border-radius: 20px;
-    }
-
-    .nifty-card {
-      padding: 25px 26px 12px;
-    }
-
-    .nifty-card h2 {
-      font-size: 25px;
-    }
-
-    .nifty-item {
-      gap: 20px;
-      padding: 19px 0;
-    }
-
-    .nifty-item p {
-      font-size: 20px;
-    }
-  }
+}
 </style>
